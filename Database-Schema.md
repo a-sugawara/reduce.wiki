@@ -1,1 +1,1 @@
-![DataBase Scheme for AirBnB](https://raw.githubusercontent.com/jdrichardsappacad/mod-5-extra-resources/main/assets/dbschemas/airbnb.jpg)
+![DataBase Scheme for AirBnB](https://cdn.discordapp.com/attachments/906471684683493386/907309201125154826/AirTimeSchema.jpg)
